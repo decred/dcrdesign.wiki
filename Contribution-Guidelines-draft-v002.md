@@ -63,7 +63,7 @@ For those interested in becoming a prospective contractor, please start by readi
 
 Alongside the general contractor model, the approach for design is similarily meritocratic and any positions/titles need to be earned. When you've built a decent understanding of the project and the technology, please contact @linnutee or any other designers listed at decred.org/contributors. 
 
-A good introduction needs to provide a realistic overview of your expertise and ability. Display of understanding the crypto-space and the project in general is needed – why, where and what to contribute (or examples of contributions). Portfolios are essentially looked at as a proof-of-legitimacy as well some relevancy of expertise and skill level.
+A good introduction needs to provide a realistic overview of your expertise and ability, what are you best at; display of understanding the crypto-space and the project in general is (why and what to contribute); or examples of contributions. Portfolios are essentially looked at as a proof-of-legitimacy as general relevancy.
  
 All introductions will be reviewed in design-ops group to help confirm a task or suggest a good first contribution. Prospect contractors and those with interest of contributing will be on-boarded further in the work flow. A good demonstration of communication, ability, thinking and understanding will receive a recommendation for contracting from design-ops. Requests for doing work without any demonstration understanding; asking for payments ahead; portfolios clearly below a median quality or bad match of ability will likely be ignored. 
 
